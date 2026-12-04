@@ -8,6 +8,7 @@ const links = [
   { href: '/news', label: 'News' },
   { href: '/teaching', label: 'Teaching' },
   { href: '/team', label: 'Team' },
+  { href: '/volute', label: 'Volute (ERC)' },
 ];
 
 export default function NavBar() {

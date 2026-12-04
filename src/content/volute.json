@@ -1,0 +1,156 @@
+{
+  "title": "Volute",
+  "subtitle": "Visual Omniversal Learning from Universal Teachers",
+  "grant": "ERC Starting Grant 101222037",
+  "period": "January 2026 – December 2030",
+  "host": "Department of Computer Science, University of Oxford",
+  "contact": "chrisr [at] robots.ox.ac.uk",
+  "summary": [
+    "Computer vision has no single foundation model in the way natural language processing does: the inputs range from images and video to depth, infrared, medical and satellite data, and the outputs from labels and masks to 3D reconstructions, many of them meant as inputs to other systems rather than for people to read.",
+    "Volute proposes a different kind of universal model, an omniversal trainer. It is a generative model, trained on large data collections, that learns priors about the world such as physics, appearance and visual diversity without needing knowledge of any particular task. It is then used as a data generator: a downstream model for a specific task is trained with a small amount of task-specific data, augmented by the world knowledge of the omniversal trainer. The aim is to drastically reduce the cost and time of labelling data for new computer-vision applications."
+  ],
+  "team": [
+    {
+      "name": "Christian Rupprecht",
+      "role": "Principal Investigator",
+      "website": "https://chrirupp.github.io"
+    },
+    {
+      "name": "Chen Hou",
+      "role": "DPhil Student",
+      "website": "https://xrchitech.github.io/"
+    }
+  ],
+  "publications": [
+    {
+      "title": "CISyn: Human Mesh Recovery in Close Interactions with Physics-Simulated Synthetic Data",
+      "authors": "Yufan Deng, Lorenza Prospero, Christian Rupprecht",
+      "venue": "arXiv 2611.18894, 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2611.18894"
+        }
+      ]
+    },
+    {
+      "title": "FLAT: Feedforward Latent Triangle Splatting for Geometrically Accurate Scene Generation",
+      "authors": "Orest Kupyn, Goutam Bhat, Philipp Henzler, Fabian Manhardt, Christian Rupprecht, Federico Tombari",
+      "venue": "arXiv 2606.24876, 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2606.24876"
+        }
+      ]
+    },
+    {
+      "title": "MMDiff: Extending Diffusion Transformers for Multi-Modal Generation",
+      "authors": "Yagmur Akarken, Orest Kupyn, Christian Rupprecht",
+      "venue": "ECCV 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2606.16673"
+        }
+      ]
+    },
+    {
+      "title": "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control",
+      "authors": "Ruining Li, Yuxin Yao, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi",
+      "venue": "arXiv 2606.14699, 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2606.14699"
+        },
+        {
+          "text": "Project page",
+          "url": "https://instruct-particulate.github.io/"
+        }
+      ]
+    },
+    {
+      "title": "VGGT-Ω",
+      "authors": "Jianyuan Wang, Minghao Chen, Shangzhan Zhang, Nikita Karaev, Johannes Schönberger, Patrick Labatut, Piotr Bojanowski, David Novotny, Andrea Vedaldi, Christian Rupprecht",
+      "venue": "CVPR 2026 (Oral)",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2605.15195"
+        }
+      ]
+    },
+    {
+      "title": "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation",
+      "authors": "Matt Zhou, Ruining Li, Xiaoyang Lyu, Zhaomou Song, Zhening Huang, Chuanxia Zheng, Christian Rupprecht, Andrea Vedaldi, Shangzhe Wu",
+      "venue": "arXiv 2605.15187, 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2605.15187"
+        },
+        {
+          "text": "Project page",
+          "url": "https://articraft3d.github.io/"
+        }
+      ]
+    },
+    {
+      "title": "Probing into Camera Control of Video Models",
+      "authors": "Chen Hou, Christian Rupprecht",
+      "venue": "arXiv 2605.14815, 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2605.14815"
+        }
+      ]
+    },
+    {
+      "title": "PoseDreamer: Scalable and Photorealistic Human Data Generation Pipeline with Diffusion Models",
+      "authors": "Lorenza Prospero, Orest Kupyn, Ostap Viniavskyi, João F. Henriques, Christian Rupprecht",
+      "venue": "arXiv 2603.28763, 2026",
+      "links": [
+        {
+          "text": "Paper (open access)",
+          "url": "https://arxiv.org/abs/2603.28763"
+        },
+        {
+          "text": "Project page",
+          "url": "https://prosperolo.github.io/posedreamer"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "name": "PoseDreamer dataset",
+      "kind": "Dataset",
+      "url": "https://huggingface.co/datasets/prosperolo/PoseDreamer",
+      "licence": "CC BY-NC 4.0 (non-commercial)",
+      "description": "500,000 synthetic images of people generated with a diffusion model, each annotated with SMPL-X body-model parameters and a rendered body-surface map.",
+      "intendedUse": "Research on human pose and shape estimation, as training data for downstream models.",
+      "limitations": "All images are AI-generated and do not depict real individuals; no image from any source dataset is included. Images can carry the biases and artefacts of the generator, and labels may not match the image exactly. For samples posed from AMASS, the pose labels are not distributed and must be rebuilt from a licensed AMASS download with the script provided."
+    },
+    {
+      "name": "PoseDreamer control LoRA",
+      "kind": "Model",
+      "url": "https://huggingface.co/prosperolo/PoseDreamer",
+      "licence": "FLUX.1 [dev] Non-Commercial License",
+      "description": "Spatial-control adapter for FLUX.1 [dev] that conditions image generation on a rendered 3D body mesh.",
+      "intendedUse": "Non-commercial research on generating training data for human-centric vision tasks.",
+      "limitations": "Inherits the limitations and licence of the FLUX.1 [dev] base model. Trained on data licensed for non-commercial research only."
+    },
+    {
+      "name": "PoseDreamer code",
+      "kind": "Code",
+      "url": "https://github.com/prosperolo/PoseDreamer",
+      "licence": "MIT",
+      "description": "The data-generation pipeline used to produce the PoseDreamer dataset.",
+      "intendedUse": "Reproducing and extending the paper's results.",
+      "limitations": "Running the pipeline requires third-party models and datasets under their own licences, which are not distributed with the code."
+    }
+  ],
+  "dmpUrl": null
+}
