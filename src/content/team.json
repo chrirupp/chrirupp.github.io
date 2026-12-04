@@ -145,24 +145,6 @@
       "coSupervisors": "J. Henriques"
     },
     {
-      "name": "Stanislaw Szymanowicz",
-      "degree": "PhD Student",
-      "startYear": 2022,
-      "image": "/images/team/stanislaw-szymanowicz.jpg",
-      "website": "https://szymanowiczs.github.io/",
-      "googleScholar": "kPJKnRIAAAAJ",
-      "coSupervisors": "A. Vedaldi"
-    },
-    {
-      "name": "Jianyuan Wang",
-      "degree": "PhD Student",
-      "startYear": 2022,
-      "image": "/images/team/jianyuan-wang.jpg",
-      "website": "https://jytime.github.io/",
-      "googleScholar": "2wk2RdgAAAAJ",
-      "coSupervisors": "D. Novotny"
-    },
-    {
       "name": "Felix Wimbauer",
       "degree": "ELLIS PhD Student",
       "startYear": 2022,
@@ -172,16 +154,40 @@
       "coSupervisors": "D. Cremers"
     },
     {
+      "name": "Jaeah Lee",
+      "degree": "PhD Student",
+      "startYear": 2026,
+      "image": null,
+      "website": null,
+      "googleScholar": null,
+      "coSupervisors": "R. Clark"
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Stanislaw Szymanowicz",
+      "degree": "PhD 2026",
+      "image": "/images/team/stanislaw-szymanowicz.jpg",
+      "website": "https://szymanowiczs.github.io/",
+      "googleScholar": "kPJKnRIAAAAJ",
+      "coSupervisors": "A. Vedaldi"
+    },
+    {
+      "name": "Jianyuan Wang",
+      "degree": "PhD 2026",
+      "image": "/images/team/jianyuan-wang.jpg",
+      "website": "https://jytime.github.io/",
+      "googleScholar": "2wk2RdgAAAAJ",
+      "coSupervisors": "D. Novotny"
+    },
+    {
       "name": "Nina Shvetsova",
-      "degree": "ELLIS PhD Student",
-      "startYear": 2021,
+      "degree": "ELLIS PhD 2026",
       "image": "/images/team/nina-shvetsova.jpg",
       "website": "https://ninatu.github.io/",
       "googleScholar": "qZtU1L4AAAAJ",
       "coSupervisors": "H. Kuehne"
-    }
-  ],
-  "alumni": [
+    },
     {
       "name": "Nikita Karaev",
       "degree": "PhD 2026",
