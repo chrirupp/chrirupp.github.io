@@ -1,6 +1,73 @@
 {
   "newsItems": [
     {
+      "date": "December 2026",
+      "title": "Three papers accepted at ICLR'27",
+      "description": "Papers accepted: TRIP, JtT, and MuPeT",
+      "type": "publication",
+      "conference": "ICLR'27",
+      "links": [
+        {
+          "text": "JtT",
+          "url": "https://arxiv.org/abs/2610.16591"
+        }
+      ]
+    },
+    {
+      "date": "December 2026",
+      "title": "Paper accepted at 3DV'27",
+      "description": "Paper accepted: CISyn",
+      "type": "publication",
+      "conference": "3DV'27",
+      "links": [
+        {
+          "text": "CISyn",
+          "url": "https://arxiv.org/abs/2611.18894"
+        }
+      ]
+    },
+    {
+      "date": "September 2026",
+      "title": "Two papers accepted at NeurIPS'26",
+      "description": "Papers accepted: Instruct-Particulate and Articraft",
+      "type": "publication",
+      "conference": "NeurIPS'26",
+      "links": [
+        {
+          "text": "Instruct-Particulate",
+          "url": "https://arxiv.org/abs/2606.14699"
+        },
+        {
+          "text": "Articraft",
+          "url": "https://arxiv.org/abs/2605.15187"
+        }
+      ]
+    },
+    {
+      "date": "August 2026",
+      "title": "Two papers accepted at BMVC'26",
+      "description": "Papers accepted: PoseDreamer and Articulate3D",
+      "type": "publication",
+      "conference": "BMVC'26",
+      "links": [
+        {
+          "text": "PoseDreamer",
+          "url": "https://arxiv.org/abs/2603.28763"
+        },
+        {
+          "text": "Articulate3D",
+          "url": "https://arxiv.org/abs/2508.19244"
+        }
+      ]
+    },
+    {
+      "date": "July 2026",
+      "title": "Paper accepted at the ASMUS workshop at MICCAI'26",
+      "description": "USPose: Improving 3D Fetal Brain Plane Localization for Volumetric Reconstruction from 2D Ultrasound with SO(3)-Equivariance",
+      "type": "publication",
+      "conference": "MICCAI'26 Workshop (ASMUS)"
+    },
+    {
       "date": "June 2026",
       "title": "Four papers accepted at ECCV'26",
       "description": "Papers accepted: MMDiff, Syn4D, SynCity 3000, and Geometric Priors in 3D Reconstruction",
@@ -39,14 +106,87 @@
       ]
     },
     {
+      "date": "April 2026",
+      "title": "Six papers accepted at CVPR'26",
+      "description": "Papers accepted: VGGT-Omega, Particulate, Scene-Centric Unsupervised Video Panoptic Segmentation, LagerNVS, LitePT, and SceneScribe-1M",
+      "type": "publication",
+      "conference": "CVPR'26",
+      "links": [
+        {
+          "text": "VGGT-Omega",
+          "url": "https://arxiv.org/abs/2605.15195"
+        },
+        {
+          "text": "Particulate",
+          "url": "https://arxiv.org/abs/2512.11798"
+        },
+        {
+          "text": "LagerNVS",
+          "url": "https://arxiv.org/abs/2603.20176"
+        },
+        {
+          "text": "LitePT",
+          "url": "https://arxiv.org/abs/2512.13689"
+        }
+      ]
+    },
+    {
       "date": "March 2026",
       "title": "Keynote at 3DV 2026",
       "description": "Gave a keynote talk \"3D Vision: Done & Dust3d?\" at the International Conference on 3D Vision (3DV 2026) in Vancouver.",
-      "type": "talk",
+      "type": "presentation",
       "links": [
         {
           "text": "Recording",
           "url": "https://www.youtube.com/watch?v=HyXHEWl99tU"
+        }
+      ]
+    },
+    {
+      "date": "January 2026",
+      "title": "Paper accepted at Medical Image Analysis",
+      "description": "Beyond Benchmarks of IUGC: Rethinking Requirements of Deep Learning Method for Intrapartum Ultrasound Biometry from Fetal Ultrasound Videos",
+      "type": "publication",
+      "journal": "Medical Image Analysis"
+    },
+    {
+      "date": "January 2026",
+      "title": "Two papers accepted at ICLR'26",
+      "description": "Papers accepted: What Happens Next? and S3OD",
+      "type": "publication",
+      "conference": "ICLR'26",
+      "links": [
+        {
+          "text": "What Happens Next?",
+          "url": "https://arxiv.org/abs/2509.21592"
+        },
+        {
+          "text": "S3OD",
+          "url": "https://arxiv.org/abs/2510.21605"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": "Four PhD students graduated",
+      "description": "Congratulations to Stanislaw Szymanowicz, Jianyuan Wang, Nina Shvetsova and Nikita Karaev on completing their PhDs!",
+      "type": "education",
+      "links": [
+        {
+          "text": "Stanislaw Szymanowicz",
+          "url": "https://szymanowiczs.github.io/"
+        },
+        {
+          "text": "Jianyuan Wang",
+          "url": "https://jytime.github.io/"
+        },
+        {
+          "text": "Nina Shvetsova",
+          "url": "https://ninatu.github.io/"
+        },
+        {
+          "text": "Nikita Karaev",
+          "url": "https://nikitakaraevv.github.io/"
         }
       ]
     },
@@ -67,51 +207,6 @@
         {
           "text": "ERC announcement",
           "url": "https://erc.europa.eu/news-events/news/erc-2025-starting-grants-results"
-        }
-      ]
-    },
-    {
-      "date": "January 2026",
-      "title": "Paper accepted at Medical Image Analysis",
-      "description": "Beyond Benchmarks of IUGC: Rethinking Requirements of Deep Learning Method for Intrapartum Ultrasound Biometry from Fetal Ultrasound Videos",
-      "type": "publication",
-      "journal": "Medical Image Analysis"
-    },
-    {
-      "date": "April 2026",
-      "title": "Six papers accepted at CVPR'26",
-      "description": "Papers accepted: VGGT-Omega, Particulate, Scene-Centric Unsupervised Video Panoptic Segmentation, LagerNVS, LitePT, and SceneScribe-1M",
-      "type": "publication",
-      "conference": "CVPR'26",
-      "links": [
-        {
-          "text": "Particulate",
-          "url": "https://arxiv.org/abs/2512.11798"
-        },
-        {
-          "text": "LagerNVS",
-          "url": "https://arxiv.org/abs/2603.20176"
-        },
-        {
-          "text": "LitePT",
-          "url": "https://arxiv.org/abs/2512.13689"
-        }
-      ]
-    },
-    {
-      "date": "January 2026",
-      "title": "Two papers accepted at ICLR'26",
-      "description": "Papers accepted: What Happens Next? and S3OD",
-      "type": "publication",
-      "conference": "ICLR'26",
-      "links": [
-        {
-          "text": "What Happens Next?",
-          "url": "https://arxiv.org/abs/2509.21592"
-        },
-        {
-          "text": "S3OD",
-          "url": "https://arxiv.org/abs/2510.21605"
         }
       ]
     },
@@ -226,6 +321,26 @@
                 "url": "https://arxiv.org/abs/2503.11651"
             }
         ]
+    },
+    {
+      "date": "2025",
+      "title": "Three PhD students graduated",
+      "description": "Congratulations to Aleksandar Shtedritski, Laurynas Karazija and Luke Melas-Kyriazi on completing their PhDs!",
+      "type": "education",
+      "links": [
+        {
+          "text": "Aleksandar Shtedritski",
+          "url": "https://suny-sht.github.io/"
+        },
+        {
+          "text": "Laurynas Karazija",
+          "url": "https://karazijal.github.io/"
+        },
+        {
+          "text": "Luke Melas-Kyriazi",
+          "url": "https://lukemelas.github.io/"
+        }
+      ]
     },
     {
         "date": "November 2024",
@@ -395,6 +510,18 @@
       ]
     },
     {
+      "date": "2024",
+      "title": "PhD student graduated",
+      "description": "Congratulations to Anna Kukleva on completing their PhD!",
+      "type": "education",
+      "links": [
+        {
+          "text": "Anna Kukleva",
+          "url": "https://annusha.github.io/"
+        }
+      ]
+    },
+    {
       "date": "October 2023",
       "title": "Three papers accepted at ICCV'23",
       "description": "Papers accepted: RedCircle (oral), Viewset Diffusion, and Pose Diffusion",
@@ -484,6 +611,22 @@
       "type": "service"
     },
     {
+      "date": "2023",
+      "title": "Two PhD students graduated",
+      "description": "Congratulations to Subhabrata Choudhury and Yaoyao Liu on completing their PhDs!",
+      "type": "education",
+      "links": [
+        {
+          "text": "Subhabrata Choudhury",
+          "url": "https://subhabratachoudhury.com/"
+        },
+        {
+          "text": "Yaoyao Liu",
+          "url": "https://yaoyaoliu.web.illinois.edu/"
+        }
+      ]
+    },
+    {
       "date": "December 2022",
       "title": "Paper accepted at NeurIPS'22",
       "description": "Paper on unsupervised video segmentation accepted",
@@ -523,6 +666,18 @@
         {
           "text": "Weakly Supervised Derendering",
           "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Wimbauer_De-Rendering_3D_Objects_in_the_Wild_CVPR_2022_paper.html"
+        }
+      ]
+    },
+    {
+      "date": "2022",
+      "title": "PhD student graduated",
+      "description": "Congratulations to Shangzhe Wu on completing their PhD!",
+      "type": "education",
+      "links": [
+        {
+          "text": "Shangzhe Wu",
+          "url": "https://elliottwu.com/"
         }
       ]
     },
@@ -609,6 +764,18 @@
         {
           "text": "Paper",
           "url": "https://arxiv.org/abs/2103.16886"
+        }
+      ]
+    },
+    {
+      "date": "2021",
+      "title": "PhD student graduated",
+      "description": "Congratulations to Yuki M. Asano on completing their PhD!",
+      "type": "education",
+      "links": [
+        {
+          "text": "Yuki M. Asano",
+          "url": "https://yukimasano.github.io/"
         }
       ]
     },

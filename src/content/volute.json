@@ -25,7 +25,7 @@
     {
       "title": "CISyn: Human Mesh Recovery in Close Interactions with Physics-Simulated Synthetic Data",
       "authors": "Yufan Deng, Lorenza Prospero, Christian Rupprecht",
-      "venue": "arXiv 2611.18894, 2026",
+      "venue": "3DV 2027",
       "links": [
         {
           "text": "Paper (open access)",
@@ -58,7 +58,7 @@
     {
       "title": "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control",
       "authors": "Ruining Li, Yuxin Yao, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi",
-      "venue": "arXiv 2606.14699, 2026",
+      "venue": "NeurIPS 2026",
       "links": [
         {
           "text": "Paper (open access)",
@@ -84,7 +84,7 @@
     {
       "title": "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation",
       "authors": "Matt Zhou, Ruining Li, Xiaoyang Lyu, Zhaomou Song, Zhening Huang, Chuanxia Zheng, Christian Rupprecht, Andrea Vedaldi, Shangzhe Wu",
-      "venue": "arXiv 2605.15187, 2026",
+      "venue": "NeurIPS 2026",
       "links": [
         {
           "text": "Paper (open access)",
@@ -110,7 +110,7 @@
     {
       "title": "PoseDreamer: Scalable and Photorealistic Human Data Generation Pipeline with Diffusion Models",
       "authors": "Lorenza Prospero, Orest Kupyn, Ostap Viniavskyi, João F. Henriques, Christian Rupprecht",
-      "venue": "arXiv 2603.28763, 2026",
+      "venue": "BMVC 2026",
       "links": [
         {
           "text": "Paper (open access)",
