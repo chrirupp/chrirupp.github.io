@@ -54,6 +54,15 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Prospective students notice */}
+      <p className="text-center text-gray-600">
+        Interested in a PhD, internship or postdoc? I don&apos;t have capacity for interns or visiting students. Please read the{' '}
+        <Link href="/team#prospective" className="text-blue-600 hover:text-blue-800 underline">
+          information for prospective students and researchers
+        </Link>{' '}
+        before emailing me.
+      </p>
+
       {/* Latest News Section */}
       <section className="bg-white p-6 rounded-lg shadow-md">
         <h2 className="text-2xl font-semibold mb-4">Latest News</h2>
